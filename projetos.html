@@ -6,18 +6,51 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>Projetos — Movimento Juntos pelo Bem</title>
     <meta name="description" content="Projetos sociais, voluntariado e formas de doação.">
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 
 <body>
-    <header>
-        <h1>Projetos</h1>
-        <nav aria-label="Navegação">
-            <ul>
-                <li><a href="index.html">Início</a></li>
-                <li><a href="projetos.html">Projetos</a></li>
-                <li><a href="cadastro.html">Cadastro</a></li>
-            </ul>
-        </nav>
+    <!-- header.html (fragmento) -->
+    <header class="site-header" role="banner">
+        <div class="container">
+            <div class="brand" role="img" aria-label="Logotipo Movimento Juntos pelo Bem">
+                <img src="assets/logo.png" alt="Movimento Juntos pelo Bem" class="logo">
+                <div>
+                    <div class="title">Movimento Juntos pelo Bem</div>
+                    <div class="sr-only">Organização sem fins lucrativos</div>
+                </div>
+            </div>
+
+            <!-- Hamburger / toggle -->
+            <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+            <label for="nav-toggle" class="hamburger" aria-hidden="false" aria-label="Abrir menu de navegação">☰</label>
+
+            <!-- Desktop nav -->
+            <nav class="main-nav" role="navigation" aria-label="Navegação principal">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+
+                    <li class="nav-item">
+                        <a href="projetos.html" aria-haspopup="true">Projetos</a>
+                        <div class="submenu" role="menu" aria-label="Submenu Projetos">
+                            <a role="menuitem" href="projetos.html#educacao">Educação</a>
+                            <a role="menuitem" href="projetos.html#alimentacao">Distribuição de Cestas</a>
+                            <a role="menuitem" href="projetos.html#capacitacao">Capacitação</a>
+                        </div>
+                    </li>
+                    <li><a href="cadastro.html">Doação</a></li>
+                </ul>
+            </nav>
+
+            <!-- Mobile menu (aparecerá quando #nav-toggle checked) -->
+            <div class="mobile-menu" role="menu" aria-label="Menu móvel">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="projetos.html">Projetos</a></li>
+                    <li><a href="cadastro.html">Doação</a></li>
+                </ul>
+            </div>
+        </div>
     </header>
 
     <main>
@@ -59,11 +92,21 @@
         </section>
     </main>
 
-    <footer>
-        <h2>Contato e Transparência</h2>
-        <p>Email: <a href="mailto:contato@esperancaviva.org.br">contato@esperancaviva.org.br</a></p>
-        <p>&copy; 2025 Movimento Juntos pelo Bem — Relatórios de impacto disponíveis mediante solicitação.</p>
-    </footer>
+
+<!-- footer (pode incluir footer padrão) -->
+<footer class="site-footer" role="contentinfo">
+    <div class="container">
+        <div>
+            <strong>Movimento Juntos pelo Bem</strong><br>
+            contato@juntospelobem.org.br
+        </div>
+        <div>
+            &copy; 2025 Movimento Juntos pelo Bem
+        </div>
+    </div>
+</footer>
+
+
 </body>
 
 </html>

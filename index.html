@@ -6,21 +6,55 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>Movimento Juntos pelo Bem — Início</title>
     <meta name="description" content="ONG Movimento Juntos pelo Bem — Transformando vidas por meio de educação, saúde ou meio ambiente">
+    <link rel="stylesheet" href="css/styles.css">
+
 </head>
 
 <body>
-    <header>
-        <h1>Movimento Juntos pelo Bem</h1>
-        <p>Transformando vidas por meio da educação, alimentação e capacitação profissional.</p>
-        <nav aria-label="Navegação principal">
-            <ul>
-                <li><a href="index.html">Início</a></li>
-                <li><a href="projetos.html">Projetos</a></li>
-                <li><a href="cadastro.html">Cadastro</a></li>
-                <li><a href="#contato">Contato</a></li>
-            </ul>
-        </nav>
+    <!-- header.html (fragmento) -->
+    <header class="site-header" role="banner">
+        <div class="container">
+            <div class="brand" role="img" aria-label="Logotipo Movimento Juntos pelo Bem">
+                <img src="assets/logo.png" alt="Movimento Juntos pelo Bem" class="logo">
+                <div>
+                    <div class="title">Movimento Juntos pelo Bem</div>
+                    <div class="sr-only">Organização sem fins lucrativos</div>
+                </div>
+            </div>
+
+            <!-- Hamburger / toggle -->
+            <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+            <label for="nav-toggle" class="hamburger" aria-hidden="false" aria-label="Abrir menu de navegação">☰</label>
+
+            <!-- Desktop nav -->
+            <nav class="main-nav" role="navigation" aria-label="Navegação principal">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+
+                    <li class="nav-item">
+                        <a href="projetos.html" aria-haspopup="true">Projetos</a>
+                        <div class="submenu" role="menu" aria-label="Submenu Projetos">
+                            <a role="menuitem" href="projetos.html#educacao">Educação</a>
+                            <a role="menuitem" href="projetos.html#alimentacao">Distribuição de Cestas</a>
+                            <a role="menuitem" href="projetos.html#capacitacao">Capacitação</a>
+                        </div>
+                    </li>
+
+                    <li><a href="cadastro.html">Doação</a></li>
+                </ul>
+            </nav>
+
+            <!-- Mobile menu (aparecerá quando #nav-toggle checked) -->
+            <div class="mobile-menu" role="menu" aria-label="Menu móvel">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="projetos.html">Projetos</a></li>
+                    <li><a href="cadastro.html">Doação</a></li>
+                </ul>
+            </div>
+        </div>
     </header>
+
 
     <main>
         <section aria-labelledby="sobre">
@@ -68,6 +102,22 @@
         </address>
         <p>&copy; 2025 Movimento Juntos pelo Bem</p>
     </footer>
+
+<!-- footer (pode incluir footer padrão) -->
+<footer class="site-footer" role="contentinfo">
+    <div class="container">
+        <div>
+            <strong>Movimento Juntos pelo Bem</strong><br>
+            contato@juntospelobem.org.br
+        </div>
+        <div>
+            &copy; 2025 Movimento Juntos pelo Bem
+        </div>
+    </div>
+</footer>
+
+
+
 </body>
 
 </html>
